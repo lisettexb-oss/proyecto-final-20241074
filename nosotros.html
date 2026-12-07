@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nosotros | Folio Libreria &amp; Papeleria</title>
+  <!-- Bootstrap 5 por CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- Fuentes: Jost (titulos) e Inter (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <!-- Mi hoja de estilos (despues de Bootstrap) -->
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== ENCABEZADO ===== -->
+  <p class="barra-anuncio">Registrate y recibe 15% de descuento en tu primera compra. <a href="contacto.html">Escribenos</a></p>
+
+  <header class="encabezado">
+    <nav class="navbar navbar-expand-lg py-3" aria-label="Menu principal">
+      <div class="container">
+        <a class="navbar-brand marca" href="index.html">
+          <img src="img/logo.svg" alt="Logo de Folio: un libro abierto dentro de un cuadrado">
+          <span>
+            <span class="marca-nombre">FOLIO</span>
+            <span class="marca-sub">Libreria &amp; Papeleria</span>
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Catalogo</a></li>
+            <li class="nav-item"><a class="nav-link" href="contacto.html">Contacto</a></li>
+          </ul>
+          <a class="boton d-none d-lg-inline-block" href="catalogo.html">Ver catalogo &rarr;</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main>
+
+    <!-- Cabecera de la pagina -->
+    <section class="cabecera-pagina">
+      <div class="container">
+        <p class="migas"><a href="index.html">Inicio</a> / Nosotros</p>
+        <h1>Nosotros</h1>
+        <p class="antetitulo mb-0">Una libreria de barrio desde 2016</p>
+      </div>
+    </section>
+
+    <section class="seccion">
+      <div class="container">
+        <div class="row g-5">
+
+          <!-- Columna principal -->
+          <div class="col-12 col-lg-8">
+            <article>
+              <h2>Nuestra historia</h2>
+              <hr class="linea">
+              <p>Folio nacio en una casa colonial de la calle Las Damas, con dos estantes de madera y una mesa para leer. Hoy somos un espacio donde conviven libros nuevos, cuadernos hechos a mano y una comunidad de lectores que se reune cada semana.</p>
+              <img class="w-100 my-4" src="img/nosotros-estantes.jpg" alt="Estantes de madera repletos de libros de distintos colores">
+
+              <h3>¿Que ofrecemos?</h3>
+              <ul>
+                <li>Literatura dominicana y del Caribe.</li>
+                <li>Novelas, poesia, ensayo y libros infantiles.</li>
+                <li>Papeleria escolar, cuadernos y plumas de escritura.</li>
+                <li>Encargos de libros que no tengamos en tienda.</li>
+                <li>Talleres y club de lectura cada sabado.</li>
+              </ul>
+
+              <h3>¿Como hacer un encargo?</h3>
+              <ol>
+                <li>Escribenos con el titulo y el autor del libro.</li>
+                <li>Te confirmamos precio y fecha de llegada.</li>
+                <li>Pasas a recogerlo a la tienda o lo enviamos a tu casa.</li>
+              </ol>
+            </article>
+
+            <!-- Tabla de servicios -->
+            <section class="mt-5">
+              <h2>Servicios y precios</h2>
+              <hr class="linea">
+              <div class="table-responsive">
+                <table class="table tabla-precios align-middle">
+                  <caption>Precios en pesos dominicanos (RD$), vigentes en 2026.</caption>
+                  <thead>
+                    <tr>
+                      <th scope="col">Servicio</th>
+                      <th scope="col">Descripcion</th>
+                      <th scope="col">Precio</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr><td>Forrado de libros</td><td>Forro plastico transparente por libro</td><td>RD$ 75</td></tr>
+                    <tr><td>Encargo especial</td><td>Pedido de un libro fuera de inventario</td><td>RD$ 250</td></tr>
+                    <tr><td>Club de lectura</td><td>Membresia mensual, incluye cafe</td><td>RD$ 600</td></tr>
+                    <tr><td>Taller de caligrafia</td><td>Dos sesiones de 2 horas con materiales</td><td>RD$ 1,800</td></tr>
+                    <tr><td>Envio a domicilio</td><td>Dentro de Santo Domingo</td><td>RD$ 200</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
+            <!-- Preguntas frecuentes (acordeon de Bootstrap) -->
+            <section class="mt-5">
+              <h2>Preguntas frecuentes</h2>
+              <hr class="linea">
+              <div class="accordion" id="preguntas">
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#p1" aria-expanded="true" aria-controls="p1">¿Venden libros usados?</button>
+                  </h3>
+                  <div id="p1" class="accordion-collapse collapse show" data-bs-parent="#preguntas">
+                    <div class="accordion-body">Si, tenemos un estante de segunda mano y aceptamos intercambios los sabados.</div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#p2" aria-expanded="false" aria-controls="p2">¿Hacen pedidos para colegios?</button>
+                  </h3>
+                  <div id="p2" class="accordion-collapse collapse" data-bs-parent="#preguntas">
+                    <div class="accordion-body">Si, preparamos listas escolares completas con descuento por volumen.</div>
+                  </div>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- Barra lateral -->
+          <aside class="col-12 col-lg-4">
+            <div class="barra-lateral mb-4">
+              <h3>Nuestros valores</h3>
+              <ul class="list-unstyled lista-valores">
+                <li>Lectura para todos</li>
+                <li>Atencion cercana</li>
+                <li>Apoyo a autores locales</li>
+                <li>Papel responsable</li>
+              </ul>
+            </div>
+            <div class="barra-lateral">
+              <img class="w-100 mb-3" src="img/nosotros-sala.jpg" alt="Sala de lectura con estantes altos y curvos llenos de libros">
+              <h3>Club de lectura</h3>
+              <p>Sabados a las 10:00 a.m. Este mes leemos novela dominicana contemporanea.</p>
+              <a class="boton" href="contacto.html">Inscribirme</a>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===== PIE DE PAGINA ===== -->
+  <footer class="pie">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h2>FOLIO</h2>
+          <p>Libreria &amp; Papeleria en la Zona Colonial de Santo Domingo.</p>
+        </div>
+        <div class="col-6 col-md-4">
+          <h3>Paginas</h3>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="catalogo.html">Catalogo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h3>Siguenos</h3>
+          <ul class="list-unstyled">
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-final text-center mb-0">&copy; 2026 Folio Libreria &amp; Papeleria. Proyecto academico TMM-201.</p>
+    </div>
+  </footer>
+
+  <!-- Unico script: Bootstrap (para el menu colapsable) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

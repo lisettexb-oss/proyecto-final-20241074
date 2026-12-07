@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto | Folio Libreria &amp; Papeleria</title>
+  <!-- Bootstrap 5 por CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+  <!-- Fuentes: Jost (titulos) e Inter (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+  <!-- Mi hoja de estilos (despues de Bootstrap) -->
+  <link href="css/estilos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- ===== ENCABEZADO ===== -->
+  <p class="barra-anuncio">Registrate y recibe 15% de descuento en tu primera compra. <a href="contacto.html">Escribenos</a></p>
+
+  <header class="encabezado">
+    <nav class="navbar navbar-expand-lg py-3" aria-label="Menu principal">
+      <div class="container">
+        <a class="navbar-brand marca" href="index.html">
+          <img src="img/logo.svg" alt="Logo de Folio: un libro abierto dentro de un cuadrado">
+          <span>
+            <span class="marca-nombre">FOLIO</span>
+            <span class="marca-sub">Libreria &amp; Papeleria</span>
+          </span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav mx-auto">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="catalogo.html">Catalogo</a></li>
+            <li class="nav-item"><a class="nav-link active" aria-current="page" href="contacto.html">Contacto</a></li>
+          </ul>
+          <a class="boton d-none d-lg-inline-block" href="catalogo.html">Ver catalogo &rarr;</a>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== CONTENIDO PRINCIPAL ===== -->
+  <main>
+
+    <!-- Cabecera de la pagina -->
+    <section class="cabecera-pagina">
+      <div class="container">
+        <p class="migas"><a href="index.html">Inicio</a> / Contacto</p>
+        <h1>Contacto</h1>
+        <p class="antetitulo mb-0">Visitanos en la Zona Colonial</p>
+      </div>
+    </section>
+
+    <!-- Dos columnas: datos a la izquierda, mapa a la derecha -->
+    <section class="seccion">
+      <div class="container">
+        <div class="row g-5">
+
+          <div class="col-12 col-lg-5">
+            <h2>Hablemos</h2>
+            <hr class="linea">
+            <address>
+              <p class="dato-contacto mb-0"><strong>Direccion:</strong><br>Calle Las Damas #18, Zona Colonial, Santo Domingo, Republica Dominicana</p>
+              <p class="dato-contacto mb-0"><strong>Telefono:</strong><br><a href="tel:+18095550188">(809) 555-0188</a></p>
+              <p class="dato-contacto mb-0"><strong>Correo:</strong><br><a href="mailto:hola@foliolibreria.com">hola@foliolibreria.com</a></p>
+            </address>
+
+            <h3 class="mt-5">Horario</h3>
+            <ul class="list-unstyled lista-horario">
+              <li><span>Lunes a viernes</span><span>9:00 a.m. – 7:00 p.m.</span></li>
+              <li><span>Sabados</span><span>9:00 a.m. – 5:00 p.m.</span></li>
+              <li><span>Domingos</span><span>10:00 a.m. – 2:00 p.m.</span></li>
+            </ul>
+
+            <h3 class="mt-5">Redes sociales</h3>
+            <p class="redes">
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a>
+              <a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+            </p>
+          </div>
+
+          <div class="col-12 col-lg-7">
+            <h2>Ubicacion</h2>
+            <hr class="linea">
+            <img class="w-100 mapa" src="img/mapa-ubicacion.svg" alt="Mapa ilustrado de la Zona Colonial que marca la ubicacion de Folio en la calle Las Damas, cerca del parque">
+            <p class="mt-3"><a class="boton boton-claro" href="https://www.google.com/maps/search/Zona+Colonial+Santo+Domingo" target="_blank" rel="noopener">Abrir en Google Maps &rarr;</a></p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ===== PIE DE PAGINA ===== -->
+  <footer class="pie">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-12 col-md-4">
+          <h2>FOLIO</h2>
+          <p>Libreria &amp; Papeleria en la Zona Colonial de Santo Domingo.</p>
+        </div>
+        <div class="col-6 col-md-4">
+          <h3>Paginas</h3>
+          <ul class="list-unstyled">
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="nosotros.html">Nosotros</a></li>
+            <li><a href="catalogo.html">Catalogo</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-6 col-md-4">
+          <h3>Siguenos</h3>
+          <ul class="list-unstyled">
+            <li><a href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a></li>
+            <li><a href="https://www.facebook.com/" target="_blank" rel="noopener">Facebook</a></li>
+            <li><a href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a></li>
+          </ul>
+        </div>
+      </div>
+      <p class="pie-final text-center mb-0">&copy; 2026 Folio Libreria &amp; Papeleria. Proyecto academico TMM-201.</p>
+    </div>
+  </footer>
+
+  <!-- Unico script: Bootstrap (para el menu colapsable) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>

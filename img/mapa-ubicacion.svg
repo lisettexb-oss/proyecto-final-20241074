@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-label="Mapa de ubicacion de Folio en la Zona Colonial">
+  <rect width="800" height="520" fill="#F3EFE9"/>
+  <!-- mar -->
+  <path d="M0 430 Q200 400 400 440 T800 420 V520 H0 Z" fill="#8A8178" opacity="0.35"/>
+  <!-- manzanas -->
+  <g fill="#FFFFFF" stroke="#8A8178" stroke-width="1">
+    <rect x="40" y="40" width="150" height="100"/>
+    <rect x="220" y="40" width="160" height="100"/>
+    <rect x="410" y="40" width="140" height="100"/>
+    <rect x="580" y="40" width="180" height="100"/>
+    <rect x="40" y="170" width="150" height="90"/>
+    <rect x="220" y="170" width="160" height="90"/>
+    <rect x="410" y="170" width="140" height="90"/>
+    <rect x="580" y="170" width="180" height="90"/>
+    <rect x="40" y="290" width="150" height="90"/>
+    <rect x="220" y="290" width="160" height="90"/>
+    <rect x="410" y="290" width="140" height="90"/>
+    <rect x="580" y="290" width="180" height="90"/>
+  </g>
+  <!-- parque -->
+  <rect x="220" y="170" width="160" height="90" fill="#8A8178" opacity="0.25"/>
+  <!-- calles -->
+  <g font-family="Arial, sans-serif" font-size="13" fill="#1E1C1A" letter-spacing="2">
+    <text x="60" y="160">CALLE EL CONDE</text>
+    <text x="430" y="282">CALLE LAS DAMAS</text>
+    <text x="250" y="220">PARQUE</text>
+  </g>
+  <!-- marcador -->
+  <g transform="translate(480 215)">
+    <circle r="34" fill="#1E1C1A" opacity="0.12"/>
+    <path d="M0 -42 C-18 -42 -28 -28 -28 -14 C-28 6 0 30 0 30 C0 30 28 6 28 -14 C28 -28 18 -42 0 -42 Z" fill="#1E1C1A"/>
+    <circle cy="-14" r="9" fill="#F3EFE9"/>
+  </g>
+  <text x="525" y="200" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#1E1C1A" letter-spacing="3">FOLIO</text>
+</svg>

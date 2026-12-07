@@ -1,0 +1,525 @@
+/* =========================================================
+   FOLIO — Libreria & Papeleria
+   Hoja de estilos propia (se enlaza DESPUES de Bootstrap)
+   ---------------------------------------------------------
+   Paleta (4 colores):
+     --tinta  #1E1C1A  (texto, botones, fondos oscuros)
+     --crema  #F3EFE9  (fondo general)
+     --piedra #8A8178  (detalles, textos secundarios)
+     --blanco #FFFFFF  (tarjetas)
+   Fuentes (2): Jost (titulos) + Inter (texto)
+   ========================================================= */
+
+:root {
+  --tinta: #1E1C1A;
+  --crema: #F3EFE9;
+  --piedra: #8A8178;
+  --blanco: #FFFFFF;
+  --fuente-titulos: "Jost", sans-serif;
+  --fuente-texto: "Inter", sans-serif;
+}
+
+/* ---------- Box Model global ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* ---------- Selectores de etiqueta ---------- */
+body {
+  margin: 0;
+  background-color: var(--crema);
+  color: var(--tinta);
+  font-family: var(--fuente-texto);
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fuente-titulos);
+  font-weight: 300;
+  line-height: 1.1;
+  color: var(--tinta);
+}
+
+h1 {
+  font-size: clamp(2.6rem, 6vw, 4.8rem);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+h2 {
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+h3 {
+  font-size: 1.3rem;
+  font-weight: 400;
+}
+
+a {
+  color: var(--tinta);
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+/* Pseudoclase :hover en enlaces */
+a:hover {
+  color: var(--piedra);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* ---------- Barra de anuncio (estilo SHOP.CO) ---------- */
+.barra-anuncio {
+  background-color: var(--tinta);
+  color: var(--crema);
+  font-size: 0.8rem;
+  text-align: center;
+  padding: 8px 16px;
+  margin: 0;
+}
+
+.barra-anuncio a {
+  color: var(--blanco);
+  text-decoration: underline;
+}
+
+/* ---------- Encabezado / menu ---------- */
+/* POSITION: el encabezado se queda pegado arriba al hacer scroll */
+.encabezado {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background-color: var(--crema);
+  border-bottom: 1px solid rgba(30, 28, 26, 0.12);
+}
+
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.marca img {
+  width: 36px;
+  height: 36px;
+}
+
+.marca-nombre {
+  font-family: var(--fuente-titulos);
+  font-size: 1.6rem;
+  letter-spacing: 8px;
+  line-height: 1;
+  display: block;
+}
+
+.marca-sub {
+  font-size: 0.6rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--piedra);
+  display: block;
+}
+
+/* Selector descendiente: enlaces dentro del menu */
+.encabezado .nav-link {
+  font-size: 0.9rem;
+  color: var(--tinta);
+  padding: 6px 4px;
+  margin: 0 12px;
+  border-bottom: 1px solid transparent;
+}
+
+.encabezado .nav-link:hover,
+.encabezado .nav-link.active {
+  color: var(--tinta);
+  border-bottom: 1px solid var(--tinta);
+}
+
+.navbar-toggler {
+  border: 1px solid var(--tinta);
+  border-radius: 0;
+}
+
+/* ---------- Botones personalizados ---------- */
+.boton {
+  display: inline-block;
+  background-color: var(--tinta);
+  color: var(--blanco);
+  border: 1px solid var(--tinta);
+  border-radius: 0;
+  padding: 12px 28px;
+  font-size: 0.9rem;
+  letter-spacing: 1px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Pseudoclase :hover en botones */
+.boton:hover {
+  background-color: transparent;
+  color: var(--tinta);
+}
+
+.boton-claro {
+  background-color: transparent;
+  color: var(--tinta);
+}
+
+.boton-claro:hover {
+  background-color: var(--tinta);
+  color: var(--blanco);
+}
+
+/* ---------- Textos pequeños tipo "etiqueta" ---------- */
+.antetitulo {
+  font-size: 0.72rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: var(--piedra);
+  margin-bottom: 16px;
+}
+
+.linea {
+  width: 40px;
+  border: 0;
+  border-top: 1px solid var(--tinta);
+  opacity: 1;
+  margin: 24px 0;
+}
+
+/* ---------- Secciones ---------- */
+.seccion {
+  padding: 80px 0;
+}
+
+.seccion-blanca {
+  background-color: var(--blanco);
+}
+
+/* ---------- Hero (estilo NORD) ---------- */
+#hero {
+  padding: 60px 0 0;
+}
+
+#hero .descripcion {
+  max-width: 380px;
+  color: var(--piedra);
+  margin: 24px 0 32px;
+}
+
+.hero-imagen {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+}
+
+/* Numeros destacados (estilo SHOP.CO) */
+.cifras {
+  margin-top: 48px;
+  gap: 32px;
+}
+
+.cifra {
+  padding-right: 32px;
+  border-right: 1px solid rgba(30, 28, 26, 0.15);
+}
+
+/* Pseudoclase estructural: la ultima cifra no lleva borde */
+.cifra:last-child {
+  border-right: none;
+}
+
+.cifra strong {
+  display: block;
+  font-family: var(--fuente-titulos);
+  font-size: 2rem;
+  font-weight: 400;
+}
+
+.cifra span {
+  font-size: 0.8rem;
+  color: var(--piedra);
+}
+
+/* ---------- Franja de editoriales ---------- */
+.franja-editoriales {
+  background-color: var(--tinta);
+  color: var(--crema);
+  padding: 28px 0;
+}
+
+.franja-editoriales span {
+  font-family: var(--fuente-titulos);
+  font-size: 1.3rem;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+}
+
+/* ---------- Tarjetas ---------- */
+.tarjeta {
+  background-color: var(--blanco);
+  border: 1px solid rgba(30, 28, 26, 0.08);
+  height: 100%;
+  transition: transform 0.25s ease;
+}
+
+.tarjeta:hover {
+  transform: translateY(-6px);
+}
+
+.tarjeta img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+}
+
+.tarjeta-cuerpo {
+  padding: 20px 24px 24px;
+}
+
+.tarjeta-numero {
+  font-size: 0.8rem;
+  color: var(--piedra);
+}
+
+.tarjeta-pie {
+  border-top: 1px solid rgba(30, 28, 26, 0.12);
+  padding-top: 12px;
+  margin-top: 12px;
+}
+
+/* ---------- Bloque destacado (oscuro) ---------- */
+.destacado {
+  background-color: var(--tinta);
+  color: var(--crema);
+}
+
+.destacado h2,
+.destacado .antetitulo {
+  color: var(--crema);
+}
+
+.destacado .linea {
+  border-top-color: var(--crema);
+}
+
+.destacado a {
+  color: var(--crema);
+  border-bottom: 1px solid var(--crema);
+}
+
+.destacado a:hover {
+  color: var(--piedra);
+}
+
+.destacado img {
+  width: 100%;
+  height: 100%;
+  min-height: 360px;
+  object-fit: cover;
+}
+
+.cita {
+  font-family: var(--fuente-titulos);
+  font-size: 1.5rem;
+  font-weight: 300;
+  line-height: 1.35;
+  margin: 0;
+}
+
+/* ---------- Encabezado de pagina interna ---------- */
+.cabecera-pagina {
+  padding: 70px 0 40px;
+  border-bottom: 1px solid rgba(30, 28, 26, 0.12);
+}
+
+.migas {
+  font-size: 0.8rem;
+  color: var(--piedra);
+}
+
+/* ---------- Nosotros: barra lateral ---------- */
+.barra-lateral {
+  background-color: var(--blanco);
+  border: 1px solid rgba(30, 28, 26, 0.08);
+  padding: 32px;
+}
+
+.lista-valores li {
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(30, 28, 26, 0.1);
+}
+
+/* Pseudoclase estructural: el primer valor va en negrita */
+.lista-valores li:first-child {
+  font-weight: 600;
+}
+
+/* Tabla de precios personalizada */
+.tabla-precios {
+  --bs-table-bg: var(--blanco);
+  border: 1px solid rgba(30, 28, 26, 0.1);
+}
+
+.tabla-precios thead th {
+  background-color: var(--tinta);
+  color: var(--crema);
+  font-weight: 400;
+  letter-spacing: 1px;
+}
+
+/* Pseudoclase estructural: filas pares con fondo crema */
+.tabla-precios tbody tr:nth-child(even) td {
+  background-color: var(--crema);
+}
+
+/* Acordeon (preguntas frecuentes) */
+.accordion {
+  --bs-accordion-border-radius: 0;
+  --bs-accordion-inner-border-radius: 0;
+  --bs-accordion-active-bg: var(--crema);
+  --bs-accordion-active-color: var(--tinta);
+  --bs-accordion-btn-focus-box-shadow: none;
+}
+
+/* ---------- Catalogo ---------- */
+/* POSITION: la tarjeta es relative para ubicar la etiqueta "Nuevo" */
+.producto {
+  position: relative;
+}
+
+.etiqueta-nuevo {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background-color: var(--tinta);
+  color: var(--blanco);
+  font-size: 0.7rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  padding: 4px 10px;
+}
+
+.precio {
+  font-family: var(--fuente-titulos);
+  font-size: 1.4rem;
+}
+
+.precio-anterior {
+  color: var(--piedra);
+  text-decoration: line-through;
+  font-size: 1rem;
+  margin-left: 8px;
+}
+
+.categoria {
+  font-size: 0.75rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--piedra);
+}
+
+/* ---------- Contacto ---------- */
+address {
+  font-style: normal;
+}
+
+.dato-contacto {
+  padding: 16px 0;
+  border-bottom: 1px solid rgba(30, 28, 26, 0.12);
+}
+
+.dato-contacto a {
+  border-bottom: 1px solid var(--tinta);
+}
+
+.lista-horario li {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px dashed rgba(30, 28, 26, 0.2);
+}
+
+.mapa {
+  border: 1px solid rgba(30, 28, 26, 0.12);
+}
+
+.redes a {
+  display: inline-block;
+  border: 1px solid var(--tinta);
+  padding: 8px 18px;
+  margin: 0 8px 8px 0;
+  font-size: 0.85rem;
+}
+
+.redes a:hover {
+  background-color: var(--tinta);
+  color: var(--blanco);
+}
+
+/* ---------- Pie de pagina ---------- */
+.pie {
+  background-color: var(--tinta);
+  color: var(--crema);
+  padding: 60px 0 24px;
+}
+
+.pie h2 {
+  color: var(--crema);
+  font-size: 1.6rem;
+  letter-spacing: 8px;
+}
+
+.pie h3 {
+  color: var(--crema);
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  margin-bottom: 16px;
+}
+
+.pie a,
+.pie p {
+  color: var(--piedra);
+  font-size: 0.9rem;
+}
+
+.pie a:hover {
+  color: var(--blanco);
+}
+
+.pie ul li {
+  margin-bottom: 6px;
+}
+
+.pie-final {
+  border-top: 1px solid rgba(243, 239, 233, 0.15);
+  margin-top: 40px;
+  padding-top: 20px;
+}
+
+/* ---------- Responsive (celular) ---------- */
+@media (max-width: 767px) {
+  .seccion {
+    padding: 56px 0;
+  }
+
+  .hero-imagen {
+    height: 320px;
+  }
+
+  .cifra {
+    padding-right: 16px;
+  }
+
+  .encabezado .nav-link {
+    margin: 0;
+  }
+}
